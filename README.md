@@ -7,3 +7,7 @@ Cristobal Zambrano Garcia · Herramientas y Metodologías para Empresas de Softw
 También se puede [descargar el PowerPoint](Documentacion_Notion_y_Confluence_animada.pptx).
 
 ## [❓ Cuestionario en Kahoot](https://create.kahoot.it/share/cuanto-sabes-de-documentacion-tecnica/9a7ca8c8-8082-4802-945d-027a88f157e5)
+
+## [🎮 Cuestionario en Gimkit](https://www.gimkit.com/view/6b18923dda0e8b15e0423fa1)
+
+Para jugar: quien presenta pulsa **Play Live** en el kit y los participantes entran en [gimkit.com/join](https://www.gimkit.com/join) con el código que sale en pantalla. No hace falta cuenta para participar.
