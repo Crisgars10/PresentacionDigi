@@ -15,3 +15,8 @@ Para jugar: quien presenta pulsa **Play Live** en el kit y los participantes ent
 ## ODS 17 · Alianzas para lograr los objetivos
 
 [▶ Ver la presentación](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FCrisgars10%2FPresentacionDigi%2Fmain%2FODS_17_Alianzas_para_lograr_los_objetivos.pptx) · [Descargar el PowerPoint](ODS_17_Alianzas_para_lograr_los_objetivos.pptx)
+
+## ODS 15 - Vida de ecosistemas terrestres (versión sencilla)
+
+- [Ver online](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FCrisgars10%2FPresentacionDigi%2Fmain%2FODS_15_Vida_de_ecosistemas_terrestres.pptx)
+- [Descargar](https://raw.githubusercontent.com/Crisgars10/PresentacionDigi/main/ODS_15_Vida_de_ecosistemas_terrestres.pptx)
