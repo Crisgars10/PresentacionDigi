@@ -11,3 +11,7 @@ También se puede [descargar el PowerPoint](Documentacion_Notion_y_Confluence_an
 ## [🎮 Cuestionario en Gimkit](https://www.gimkit.com/view/6b18923dda0e8b15e0423fa1)
 
 Para jugar: quien presenta pulsa **Play Live** en el kit y los participantes entran en [gimkit.com/join](https://www.gimkit.com/join) con el código que sale en pantalla. No hace falta cuenta para participar.
+
+## ODS 17 · Alianzas para lograr los objetivos
+
+[▶ Ver la presentación](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FCrisgars10%2FPresentacionDigi%2Fmain%2FODS_17_Alianzas_para_lograr_los_objetivos.pptx) · [Descargar el PowerPoint](ODS_17_Alianzas_para_lograr_los_objetivos.pptx)
