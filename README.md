@@ -20,3 +20,8 @@ Para jugar: quien presenta pulsa **Play Live** en el kit y los participantes ent
 
 - [Ver online](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FCrisgars10%2FPresentacionDigi%2Fmain%2FODS_15_Vida_de_ecosistemas_terrestres_v2.pptx)
 - [Descargar](https://raw.githubusercontent.com/Crisgars10/PresentacionDigi/main/ODS_15_Vida_de_ecosistemas_terrestres_v2.pptx)
+
+
+## Entornos de Desarrollo · Resumen (1.1 a 3.4)
+
+[Ver el resumen](Resumen_Entornos_1.1_a_3.4.md)
